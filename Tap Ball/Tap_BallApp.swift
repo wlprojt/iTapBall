@@ -11,7 +11,8 @@ import SwiftUI
 struct Tap_BallApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+//            ContentView()
+            TapBallGameView()
         }
     }
 }
